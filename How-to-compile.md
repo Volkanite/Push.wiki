@@ -2,11 +2,15 @@ From most viable to least viable. Driver needs WDK (600MB).
 
 Visual Studio
 -------------
-- Setup Size: 2-3GB
+- Setup Size: 2-3GB   D:
 
 Code Blocks (msvc)
 -----------------
-- Setup Size: 2-3GB, 50-100MB if you know where to get compiler only ;)
+- Setup Size: 600MB, 50-100MB if you know where to get compiler only ;)
+- Download loc:
+ - CodeBlocks (http://www.codeblocks.org/downloads/26)
+ - ISO (http://www.microsoft.com/en-us/download/details.aspx?id=8442)
+ - Web (http://www.microsoft.com/en-us/download/details.aspx?id=8279)
 
 Code Blocks (gcc)
 -----------------
@@ -14,7 +18,10 @@ Code Blocks (gcc)
 
 Pure MSVC
 ---------
-- Setup Size 200KB if you know where to get compiler only ;)
+- Setup Size: 600MB, 200KB if you know where to get compiler only ;)
+- Download loc:
+ - ISO (http://www.microsoft.com/en-us/download/details.aspx?id=8442)
+ - Web (http://www.microsoft.com/en-us/download/details.aspx?id=8279)
 
 Pure GCC
 --------
