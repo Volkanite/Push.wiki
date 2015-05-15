@@ -2,7 +2,7 @@ From most to least viable.
 
  `git clone https://github.com/Volkanite/Push.git` then follow the necessary steps below.
 
-Visual Studio
+Visual Studio 2013
 -------------
 - **Setup Size**: 2-3GB   D:
 
