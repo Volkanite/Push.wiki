@@ -1,6 +1,7 @@
-From most to least viable.
-
+Download DirectX SDK, then
  `git clone https://github.com/Volkanite/Push.git` then follow the necessary steps below.
+
+From most to least viable. 
 
 Visual Studio 2013
 -------------
