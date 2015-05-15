@@ -1,4 +1,4 @@
-From most viable to least viable. Driver needs WDK (600MB). Clone with:
+From most to least viable.
 
  `git clone https://github.com/Volkanite/Push.git` then follow the necessary steps below.
 
