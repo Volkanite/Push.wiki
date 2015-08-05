@@ -9,4 +9,15 @@ Values: True, False
 `[Settings]`<br>
 `FrameLimit=True`
 
-...
+**Force maximum gpu clocks** <br>
+Desc: Forces the graphics to NOT drop/lower it's gpu/memory clock speeds. <br>
+Space: Per-Game <br>
+Type: BOOLEAN <br>
+Values: True, False
+
+`[Games]` <br>
+`C:\Steam\steamapps\common\SomeGame\SomeGame.exe=1` <br>
+`C:\Steam\steamapps\common\AnotherGame\AnotherGame.exe=2` <br>
+`[Game Settings]` <br>
+`(1).ForceMaxClocks=True` <br>
+`(2).ForceMaxClocks=False` <br>
