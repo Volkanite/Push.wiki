@@ -10,7 +10,7 @@ Values: True, False
 `FrameLimit=True`
 
 **Force maximum gpu clocks** <br>
-Desc: Forces the graphics to NOT drop/lower it's gpu/memory clock speeds. <br>
+Desc: Forces the graphics to NOT drop/lower it's gpu/memory clock speeds. Can also be accessed through in-game menu, _GPU=>Force Max Clocks_ but is not persistent.<br>
 Space: Per-Game <br>
 Type: BOOLEAN <br>
 Values: True, False
