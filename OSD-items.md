@@ -3,5 +3,12 @@ This page describes osd items.
 **CPU** <br>
 Auto activates when cpu load is greater than 95%. Turns red when frame rate is below desired fps and cpu load is greater than 95%. This might always auto-activate when gaming with v-sync off, as the game tries to render as much frames as possible hence eating alot of cpu time.
 
+**GPU** <br>
+Auto activates when gpu load is greater than 90%. Turns red when frame rate is below desired fps and gpu load is greater than 95%. This might always auto-activate when gaming with v-sync off, as the game tries to render as much frames as possible hence eating alot of gpu time.
+
+**GPU [MHz]** <br>
+The two variants are gpu engine clock and gpu memory clock. <br>
+Auto-activates and instantly turns red when frame rate is below desired fps AND gpu load is greater than 90% AND gpu engine clock OR gpu memory clock are not running at full speed. Some graphics card have lower performance states which allow the graphics card to use less power when not doing much work or idle. In a gaming scenario the card is _supposed_ to switch to higher clocks on the fly when the demand for more gpu processing power is met but sometimes this switching just isn't fast enough, for instance going from a slightly gpu intense scene to an extremely intense one, or explosions going off near the player. You might also want to look at Push's per-game setting [ForceMaxClocks](https://github.com/Volkanite/Push/wiki/ini-settings)
+
 **RAM** <br>
 Auto activates when ram usage is greater than 90%. Turns red when committed bytes is greater than total physical memory.
