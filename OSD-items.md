@@ -20,4 +20,4 @@ Auto-activates when ram usage is greater than 90%. Turns red when committed byte
 Does not auto-activate. Gives you an idea of how much data is being read/written while gaming.
 
 **DSK (Response Time)** <br>
-Not properly implemented. Auto-activates when disk response time is greater than 6 seconds. Can help diagnose problems like game stuttering/freezing. Shows disk response time, updating it every second with response times from random disk operations, not very useful right now. Users seeing the auto-activation of this item should really look into deeper diagnostics of faulty disks. Taking matters a step further, why not try Push's ram disk?
+Not properly implemented. Auto-activates when disk response time is greater than 6 seconds. Shows highest disk response time. Can help diagnose problems like game stuttering/freezing. 
