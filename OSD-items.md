@@ -20,4 +20,4 @@ Auto-activates when ram usage is greater than 90%. Turns red when committed byte
 Does not auto-activate. Gives you an idea of how much data is being read/written while gaming.
 
 **DSK (Response Time)** <br>
-Not properly implemented. Auto-activates when disk response time is greater than 6 seconds. Shows highest disk response time. Can help diagnose problems like game stuttering/freezing. 
+Auto-activates and turns red when disk response time is greater than 5 seconds. Shows highest disk response time. Can help diagnose problems like game stuttering/freezing. 
