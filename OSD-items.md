@@ -7,7 +7,7 @@ Auto-activates when cpu load is greater than 95%. Turns red when frame rate is b
 Does not auto-activate. Shows highest usage of all CPUs.
 
 **GPU (Load)** <br>
-Auto-activates when gpu load is greater than 90%. Turns red when frame rate is below desired fps and gpu load is greater than 95%. This might always auto-activate when gaming with v-sync off, as the game tries to render as much frames as possible hence eating alot of gpu time.
+Auto-activates when gpu load is greater than 90%. Turns red when frame rate is below desired fps and gpu load is greater than 95%. This might always auto-activate when gaming with v-sync off, as the game tries to render as much frames as possible hence eating alot of gpu time. When having gpu performance issues, it is first recommended to lower the game's resolution and graphics quality settings. If lowering of graphics quality doesn't resolve the problem then you can try overclocking your gpu. When overclocking fails, it's clear that it's time for an upgrade.
 
 **GPU (Speed)** <br>
 The two variants are gpu engine clock and gpu memory clock. <br>
