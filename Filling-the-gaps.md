@@ -1,0 +1,6 @@
+This page is dedicated to things we know exist but can't accurately measure.
+
+**AMD APU Memory Bottlenecks** <br>
+Background: Since AMD APU rely on system memory as graphics memory this means slow memory will affect graphic performance. <br>
+Symptoms: Game is lagging but Push shows no hint of what the issue could be. Lowering graphical settings equals better frame rate but when upped, GPU load isn't significantly affected but the game still seems to be hitting an invisible bottleneck. <br>
+Diagnosis: Increase and decrease memory speed in bios and see if frame rate increases/decreases.
