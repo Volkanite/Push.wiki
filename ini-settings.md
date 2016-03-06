@@ -21,3 +21,9 @@ Values: True, False
 `[Game Settings]` <br>
 `(1).ForceMaxClocks=True` <br>
 `(2).ForceMaxClocks=False` <br>
+
+**D3DKMT GPU load monitoring** <br>
+Desc: AMD ADL GPU load monitoring is sometimes finicky. Try D3DKMT instead.
+
+`[Settings]`<br>
+`GpuUsageD3DKMT=True`
