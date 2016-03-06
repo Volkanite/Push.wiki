@@ -6,5 +6,7 @@ Symptoms: Game is lagging but Push shows no hint of what the issue could be. Low
 Diagnosis: Increase and decrease memory speed in bios and see if frame rate increases/decreases. <br>
 Interests: [Memory bandwidth](https://en.wikipedia.org/wiki/List_of_device_bit_rates#Dynamic_random-access_memory), [PCI Express bus bandwith](https://en.wikipedia.org/wiki/List_of_device_bit_rates#Computer_buses), [GPU-Z](https://www.techpowerup.com/gpuz/), [GPU Memory Benchmark](http://www.bealto.com/gpu-benchmarks_mem.html)
 
+![Kabini](http://media.bestofmicro.com/6/P/440881/original/Kabini-diagram.png)
+
 **Waking of sleeping disks** <br>
 Causes lag only for short periods while disk is spinning up. Normally experienced at game start as a file the game needs to access might be on a sleeping disk.
