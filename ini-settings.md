@@ -30,7 +30,7 @@ AMD ADL GPU load monitoring is sometimes finicky. Try D3DKMT instead.
 
 ## Overlay Interface
 Set which interface Push uses.
-<br> Values: True, False
+<br> Values: PURE, RTSS
 
 `[Settings]`<br>
 `OverlayInterface=PURE`
