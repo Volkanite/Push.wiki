@@ -23,6 +23,7 @@ Allows user to override vysnc settings.
 `(1).ForceVsync=FORCE_ON` <br>
 `(2).ForceVsync=FORCE_OFF` <br>
 
+## GPU
 ### Force maximum gpu clocks
 Forces the graphics to NOT drop/lower it's gpu/memory clock speeds. Can also be accessed through in-game menu, _GPU=>Force Max Clocks_ but is not persistent.<br>
 Space: Per-Game <br>
