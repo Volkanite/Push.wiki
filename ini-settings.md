@@ -3,7 +3,7 @@ Create a file named push.ini in same directory as executable and save it as unic
 ## D3D
 ### Frame Limit
 Sets frame rate limit to a hard coded 80 fps. Will add functionality to change later. <br>
-Space: Global <br>
+Usage: Global <br>
 Type: BOOLEAN <br>
 Values: True, False
 
@@ -12,8 +12,8 @@ Values: True, False
 
 ### Vsync
 Allows user to override vysnc settings.
-<br> Space: Per-Game
-<br> Type: BOOLEAN
+<br> Usage: Per-Game
+<br> Type: PUSH_VSYNC_OVERRIDE_MODE
 <br> Values: FORCE_ON, FORCE_OFF
 
 `[Games]` <br>
