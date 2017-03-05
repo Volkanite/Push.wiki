@@ -49,3 +49,12 @@ Set which interface Push uses.
 
 `[Settings]`<br>
 `OverlayInterface=PURE`
+
+### Keep Fps
+By default the frame rate counter disappears after frame rate is stable, and returns when unstable. This setting forces frame rate counter to stay on-screen regardless of frame stability.
+<br> Usage: Global <br>
+Type: BOOLEAN <br>
+Values: True, False
+
+`[Settings]`<br>
+`KeepFps=True`
