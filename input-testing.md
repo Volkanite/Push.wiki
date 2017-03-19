@@ -4,7 +4,7 @@ https://github.com/Volkanite/Push/issues?q=is%3Aissue+is%3Aclosed+label%3Aoverla
 Left 4 Dead
 <br> Call of Duty: Modern Warfare [**KEYBOARD_HOOK_DETOURS** | **KEYBOARD_HOOK_KEYBOARD**]
 <br> Call of Duty: Modern Warfare 2 [**KEYBOARD_HOOK_DETOURS** | **KEYBOARD_HOOK_KEYBOARD**]
-<br> Call of Duty: Black Ops
+<br> Call of Duty: Black Ops [**KEYBOARD_HOOK_DETOURS** | **KEYBOARD_HOOK_KEYBOARD**]
 <br> Unigine Heaven
 <br> PCSX2
 <br> Metro 2033
