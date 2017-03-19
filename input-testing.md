@@ -6,8 +6,14 @@ Call of Duty: Modern Warfare [**KEYBOARD_HOOK_DETOURS** | **KEYBOARD_HOOK_KEYBOA
 <br> Call of Duty: Black Ops [**KEYBOARD_HOOK_DETOURS** | **KEYBOARD_HOOK_KEYBOARD**]
 <br> Unigine Heaven [**KEYBOARD_HOOK_DETOURS** | **KEYBOARD_HOOK_KEYBOARD** | **KEYBOARD_HOOK_SUBCLASS**]
 <br> PCSX2
-<br> Metro 2033 (DirectInput) [**KEYBOARD_HOOK_KEYBOARD**]
+##Metro 2033
+Interface: DirectInput
+<br> Compatible: KEYBOARD_HOOK_DETOURS | KEYBOARD_HOOK_RAW
+Incompatibale: [**KEYBOARD_HOOK_KEYBOARD**]
+
+[**KEYBOARD_HOOK_KEYBOARD**]
 
 ## HAWX 
-Compatible: KEYBOARD_HOOK_DETOURS | KEYBOARD_HOOK_RAW
+Interface: DirectInput
+<br> Compatible: KEYBOARD_HOOK_DETOURS | KEYBOARD_HOOK_RAW
 Incompatibale: [**KEYBOARD_HOOK_KEYBOARD**]
