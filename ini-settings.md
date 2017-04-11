@@ -58,3 +58,7 @@ Values: True, False
 
 `[Settings]`<br>
 `KeepFps=True`
+
+### KeyboardHookType
+Set the type of keyboard hook to use.
+<br> Values: AUTO, SUBCLASS, MESSAGE, KEYBOARD, DETOURS, RAW
