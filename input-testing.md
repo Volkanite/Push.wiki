@@ -18,3 +18,9 @@ Incompatibale: [**KEYBOARD_HOOK_KEYBOARD**]
 Interface: DirectInput
 <br> Compatible: KEYBOARD_HOOK_DETOURS | KEYBOARD_HOOK_RAW
 <br> Incompatibale: [**KEYBOARD_HOOK_KEYBOARD**]
+
+tf2
+
+borderlands
+
+bulletstorm
