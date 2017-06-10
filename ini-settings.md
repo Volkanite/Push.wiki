@@ -1,6 +1,6 @@
 Create a file named push.ini in same directory as executable and save it as unicode (UTF-16LE). See https://github.com/Volkanite/Push/blob/master/ini.txt
 
-Here are some settings:
+Here are some examples:
 
 ## Examples
 ### Global
