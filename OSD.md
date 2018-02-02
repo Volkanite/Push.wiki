@@ -25,5 +25,5 @@ Does not auto-activate. Gives you an idea of how much data is being read/written
 Auto-activates when disk response time is greater than 4 seconds. Turns red when frame rate is below desired fps and disk response time is greater than 4 seconds. Shows highest disk response time. Can help diagnose problems like game stuttering/freezing. Users seeing the auto-activation of this item should really look into deeper diagnostics of faulty disks. Push logs the files with response times greater than 4 seconds to a file called _debug.log_. You can use Push's ram disk feature to put these slow files on a ram disk for faster access; This however, is not a solution for faulty disks.
 
 ## Technologies
-### DFF Dynamic FPS Feedback
+### DFF (Dynamic FPS Feedback)
 Changes FPS counter color depending on conditions of frame time. Eg. turn FPS counter orange when framelimiting or red when lagging)
