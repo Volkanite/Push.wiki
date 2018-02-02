@@ -1,5 +1,4 @@
-This page describes osd items.
-
+## Items
 **CPU** <br>
 Auto-activates when cpu load is greater than 95%. Turns red when frame rate is below desired fps and cpu load is greater than 95%. This might always auto-activate when gaming with v-sync off, as the game tries to render as much frames as possible hence eating alot of cpu time. Background processes running on a system can severely impact system performance, it's good to do benchmarks to see how your system is performing instead of just expecting it to perform well.
 
@@ -24,3 +23,7 @@ Does not auto-activate. Gives you an idea of how much data is being read/written
 
 **DSK (Response Time)** <br>
 Auto-activates when disk response time is greater than 4 seconds. Turns red when frame rate is below desired fps and disk response time is greater than 4 seconds. Shows highest disk response time. Can help diagnose problems like game stuttering/freezing. Users seeing the auto-activation of this item should really look into deeper diagnostics of faulty disks. Push logs the files with response times greater than 4 seconds to a file called _debug.log_. You can use Push's ram disk feature to put these slow files on a ram disk for faster access; This however, is not a solution for faulty disks.
+
+## Technologies
+### DFF Dynamic FPS Feedback
+Changes FPS counter color depending on conditions of frame time. Eg. turn FPS counter orange when framelimiting or red when lagging)
