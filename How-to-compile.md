@@ -10,7 +10,7 @@ Visual Studio 2013
 
 - **Howto**
 
-Open Push_2013.sln and click the play button. LOL, sorry i just cant take anything seriously, maybe later i'll come back and tell you how to click the play button.
+Open _Push_2013.sln_ and click the play button. LOL, sorry i just cant take anything seriously, maybe later i'll come back and tell you how to click the play button.
 
 You can also run _build.bat_ from the command line if you want to feel like a ninja. :smile_cat:
 
