@@ -6,7 +6,7 @@ From most to least viable.
 
 Visual Studio 2013
 -------------
-- **Setup Size**: 2-3GB   D:
+- **Setup Size**: 2-3GB   :frowning:
 
 - **Howto**
 
