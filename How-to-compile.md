@@ -23,7 +23,7 @@ Code Blocks (msvc)
 
 - **Howto**:
 
-Open Push.workspace, right click the thing, build :smiley_cat:
+Open Push.workspace, right click the thing, build :joy:
 
 
 Code Blocks (gcc)
@@ -32,4 +32,4 @@ Code Blocks (gcc)
 
 - **Howto**:
 
-Open Push.workspace, change compiler to gcc, right click the thing, build :smiley_cat:
+Open Push.workspace, change compiler to gcc, right click the thing, build :joy:
