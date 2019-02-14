@@ -1,4 +1,4 @@
-Download DirectX SDK. After, clone repo with:
+Clone repo with:
 
  `git clone https://github.com/Volkanite/Push.git` then follow the necessary steps below.
 
