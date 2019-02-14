@@ -12,6 +12,8 @@ Visual Studio 2013
 
 Open Push.sln and click the play button. LOL, sorry i just cant take anything seriously, maybe later i'll come back and tell you how to click the play button.
 
+You can also run _build.bat_ from the command line if you want to feel like a ninja. :smile_cat:
+
 Code Blocks (msvc)
 -----------------
 - **Setup Size**: 600MB, 50-100MB if you know where to get compiler only ;)
