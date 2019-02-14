@@ -23,7 +23,7 @@ Code Blocks (msvc)
 
 - **Howto**:
 
-Open Push.workspace, right click the thing, build :D
+Open Push.workspace, right click the thing, build :smiley_cat:
 
 
 Code Blocks (gcc)
@@ -32,23 +32,4 @@ Code Blocks (gcc)
 
 - **Howto**:
 
-Open Push.workspace, change compiler to gcc, right click the thing, build :D
-
-
-Pure MSVC
----------
-- **Setup Size**: 600MB, 200KB if you know where to get compiler only ;)
-
-- **Downloads**:
- - ISO (http://www.microsoft.com/en-us/download/details.aspx?id=8442)
- - Web (http://www.microsoft.com/en-us/download/details.aspx?id=8279)
-
-- **Howto**:
-
-I haven't done this yet, you are on your own.
-
-
-Pure GCC
---------
-- **Setup Size**: 200KB
-- **Howto**: run compile.bat from command line
+Open Push.workspace, change compiler to gcc, right click the thing, build :smiley_cat:
